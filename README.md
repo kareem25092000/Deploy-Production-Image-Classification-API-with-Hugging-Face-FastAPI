@@ -1,0 +1,2 @@
+# Deploy Production Image Classification API with Hugging Face & FastAPI
+In this project, we will build a scalable image classification system using state-of-the-art models from Hugging Face Transformers. we will fine-tune multiple models on a custom image dataset, deploy them as individual routes using FastAPI, and create an API that serves real-time predictions for different classification tasks.
